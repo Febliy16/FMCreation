@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Truck Configurator</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+
+</head>
+
+<body>
+
+<div class="bg-blur"></div>
+
+<nav class="navbar">
+    <div class="logo">
+        TRUCK CONFIGURATOR
+    </div>
+</nav>
+
+<div class="step-indicator">
+
+    <div class="dot active"></div>
+    <div class="line"></div>
+
+    <div class="dot"></div>
+    <div class="line"></div>
+
+    <div class="dot"></div>
+    <div class="line"></div>
+
+    <div class="dot"></div>
+
+</div>
+
+<!-- SECTION 1 -->
+<div id="step1" class="step active">
+
+<section class="hero">
+
+    <div class="viewer-container">
+
+        <canvas id="truckViewer"></canvas>
+
+        <div class="viewer-overlay">
+
+            <span class="badge">
+                3D Preview
+            </span>
+
+            <h1>
+                Build Your Dream Truck
+            </h1>
+
+            <p>
+                Putar truck 360° dan sesuaikan variasi sesuai kebutuhan Anda.
+            </p>
+
+            <button id="startBtn">
+                Mulai Kostumisasi
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<!-- SECTION 2 -->
+<div id="step2" class="step">
+
+<section id="configurator">
+
+    <div class="section-header">
+
+        
+
+        <h2>Kustomisasi Truck Anda</h2>
+
+        <div class="progress-wrap">
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <span id="progressText">
+                0%
+            </span>
+
+        </div>
+
+    </div>
+
+    <div id="partsContainer"></div>
+
+    <button
+        id="nextToCustomer"
+        class="next-btn hidden">
+
+        Lanjut Data Pemesan
+
+    </button>
+
+    <div id="summaryBar" class="summary-bar hidden">
+
+    <div class="summary-info">
+
+        <span id="summaryCount">
+
+            0/6 Part Dipilih
+
+        </span>
+
+    </div>
+
+    <div class="summary-actions">
+
+    <button id="toggleSummary">
+
+        ▼
+
+    </button>
+
+    </div>
+
+</div>
+
+<div id="summaryDrawer" class="summary-drawer">
+
+    <div class="summary-drawer-header">
+
+        <h3>Ringkasan Pilihan</h3>
+
+    </div>
+
+    <div id="summaryContent">
+
+    </div>
+
+</div>
+
+</section>
+
+</div>
+
+<!-- SECTION 3 -->
+
+<div id="step3" class="step">
+
+<section id="customer">
+    
+    <h2>Data Pemesan</h2>
+
+    <form id="customerForm">
+
+        <input
+            id="nama"
+            type="text"
+            placeholder="Nama Lengkap"
+            required>
+
+        <input
+            id="alamat"
+            type="text"
+            placeholder="Alamat"
+            required>
+
+        <input
+            id="usia"
+            type="number"
+            placeholder="Usia"
+            required>
+
+        <input
+            id="plat"
+            type="text"
+            placeholder="Nomor Plat"
+            required>
+
+        <button
+            type="button"
+            id="generateBtn">
+
+            Generate Pesanan
+
+        </button>
+
+    </form>
+
+</section>
+
+</div>
+
+<!-- SECTION 4 -->
+
+<div id="step4" class="step">
+<section id="result">
+    
+    <h2>Kode Pesanan</h2>
+
+    <div
+        id="generatedCode"
+        class="code-box">
+
+        MENUNGGU GENERATE...
+
+    </div>
+
+    <button
+        id="sendWhatsapp"
+        class="wa-btn hidden">
+
+        Lanjut
+
+    </button>
+
+</section>
+
+</div>
+
+
+
+<script type="module" src="assets/js/model-viewer.js"></script>
+<script defer src="assets/js/app.js"></script>
+<script defer src="assets/js/configurator.js"></script>
+<script src="assets/js/carousel.js"></script>
+<script src="assets/js/encoder.js"></script>
+<script src="assets/js/navigation.js"></script>
+
+</body>
+</html>
